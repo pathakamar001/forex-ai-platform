@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background: #f4f7fb; color: #172033; }
+header { background: #071426; color: white; padding: 18px 8%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 10; }
+.logo { font-size: 24px; font-weight: bold; color: #38bdf8; }
+nav a { color: white; text-decoration: none; margin-left: 18px; }
+nav a:hover { color: #38bdf8; }
+.hero { min-height: 430px; display: flex; align-items: center; padding: 70px 8%; color: white; background: linear-gradient(rgba(7,20,38,.85), rgba(7,20,38,.85)), url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; }
+.hero h1 { max-width: 760px; font-size: 48px; margin-bottom: 18px; }
+.hero p { max-width: 650px; font-size: 18px; color: #dbeafe; margin-bottom: 26px; }
+.btn, button { background: #38bdf8; color: #071426; border: 0; padding: 13px 22px; border-radius: 10px; font-weight: bold; cursor: pointer; text-decoration: none; display: inline-block; }
+button:hover, .btn:hover { background: #0ea5e9; color: white; }
+main { padding: 50px 8%; }
+.cards, .panel-grid, .security-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-bottom: 34px; }
+.card, .panel { background: white; border-radius: 16px; padding: 26px; box-shadow: 0 10px 25px rgba(0,0,0,.08); }
+.card h3, .panel h2 { color: #071426; margin-bottom: 12px; }
+.card p { color: #64748b; }
+input { width: 100%; padding: 13px; margin: 8px 0; border: 1px solid #cbd5e1; border-radius: 8px; }
+pre { background: #071426; color: #dbeafe; margin-top: 16px; padding: 16px; border-radius: 12px; overflow-x: auto; min-height: 70px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+footer { background: #071426; color: white; text-align: center; padding: 24px; margin-top: 30px; }
+@media (max-width: 700px) { header { flex-direction: column; gap: 12px; } .hero h1 { font-size: 34px; } }

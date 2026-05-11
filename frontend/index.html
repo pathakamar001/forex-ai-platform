@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ForexAI Shield Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">ForexAI Shield</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#auth">Login</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#security">Security</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div>
+      <h1>Secure AI-Driven Forex Trading Platform</h1>
+      <p>AI-powered Forex predictions, secure trading, fraud detection, audit logs, and real-time monitoring.</p>
+      <a href="#auth" class="btn">Start Demo</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="cards">
+      <div class="card"><h3>AI Prediction</h3><p>Generate Buy/Sell/Hold signals using a demo machine learning model.</p></div>
+      <div class="card"><h3>Secure Backend</h3><p>JWT authentication, bcrypt password hashing, MFA secret, and RBAC.</p></div>
+      <div class="card"><h3>Monitoring</h3><p>Check database status, CPU usage, memory, disk, and audit logs.</p></div>
+    </section>
+
+    <section id="auth" class="panel-grid">
+      <div class="panel">
+        <h2>Register</h2>
+        <input id="regUsername" placeholder="Username" />
+        <input id="regEmail" placeholder="Email" />
+        <input id="regPassword" placeholder="Password" type="password" />
+        <button onclick="registerUser()">Register</button>
+        <pre id="registerResult"></pre>
+      </div>
+
+      <div class="panel">
+        <h2>Login</h2>
+        <input id="loginEmail" placeholder="Email" />
+        <input id="loginPassword" placeholder="Password" type="password" />
+        <input id="loginMfa" placeholder="MFA code optional" />
+        <button onclick="loginUser()">Login</button>
+        <pre id="loginResult"></pre>
+      </div>
+    </section>
+
+    <section id="dashboard" class="panel">
+      <h2>Trading Dashboard</h2>
+      <div class="actions">
+        <button onclick="getProfile()">My Profile</button>
+        <button onclick="getPrediction()">Get EUR/USD Prediction</button>
+        <button onclick="placeTrade()">Place Demo Trade</button>
+        <button onclick="getTrades()">View Trades</button>
+        <button onclick="getHealth()">System Health</button>
+      </div>
+      <pre id="dashboardResult"></pre>
+    </section>
+
+    <section id="security" class="security-grid">
+      <div class="card"><h3>Password Hashing</h3><p>bcrypt protects user passwords before storing them in MySQL.</p></div>
+      <div class="card"><h3>JWT Authentication</h3><p>Users receive secure tokens after login to access protected APIs.</p></div>
+      <div class="card"><h3>Role Access</h3><p>Admins have special access to fraud alerts, audit logs, and trade status updates.</p></div>
+      <div class="card"><h3>Fraud Alerts</h3><p>Large trades can automatically create fraud alerts for admin review.</p></div>
+    </section>
+  </main>
+
+  <footer>© 2026 ForexAI Shield | Student Capstone Project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
